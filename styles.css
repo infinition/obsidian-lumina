@@ -2665,3 +2665,7 @@
   font-size: 8px;
   cursor: default;
 }
+
+.modal-bg.lumina-confirm-bg {
+    opacity: 0.85;
+}

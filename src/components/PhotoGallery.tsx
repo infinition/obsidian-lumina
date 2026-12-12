@@ -33,8 +33,7 @@ function showConfirmDialog(message: string): Promise<boolean> {
     const overlay = document.createElement('div');
     overlay.className = 'modal-container mod-confirmation';
     const bg = document.createElement('div');
-    bg.className = 'modal-bg';
-    bg.style.opacity = '0.85';
+    bg.className = 'modal-bg lumina-confirm-bg';
     bg.addEventListener('click', () => { overlay.remove(); resolve(false); });
     const modal = document.createElement('div');
     modal.className = 'modal mod-confirmation';
