@@ -1,7 +1,7 @@
 {
-    "id": "lumina",
-    "name": "Lumina",
-    "version": "4.0.3",
+    "id": "lumina-gallery",
+    "name": "Lumina Gallery",
+    "version": "4.0.4",
     "minAppVersion": "0.15.0",
     "description": "High-performance photo and video gallery. Justified, square, panorama layouts. Lightbox, slideshow, drag-to-note, persistent cache.",
     "author": "Fabien Polly (Infinition)",
