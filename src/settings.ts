@@ -179,9 +179,8 @@ export class LuminaSettingTab extends PluginSettingTab {
   }
 
   private resolveColorToRgba(value: string): { r: number; g: number; b: number; a: number } | null {
-    const probe = document.createElement('span');
-    probe.style.setProperty('color', '');
-    probe.style.setProperty('color', value);
+    const probe = createSpan();
+    probe.setCssProps({ color: value });
     if (!probe.style.getPropertyValue('color')) return null;
 
     document.body.appendChild(probe);
